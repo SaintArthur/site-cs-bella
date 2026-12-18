@@ -12,7 +12,7 @@ Levantado em 23/09/2026 e atualizado no mesmo dia, depois das correções.
   os comentários de briefing. O FAQPage continua idêntico ao FAQ visível (8
   perguntas, conferido por script).
 - **WhatsApp**: os 6 links `wa.me` e o montado pelo JavaScript do formulário
-  apontam para `5527999073651`, o comercial da Conecta — o mesmo do site
+  apontam para `5527998296657`, o comercial da Conecta — o mesmo do site
   institucional, por decisão do dono. O número pessoal do Matheus
   (`5527999941710`) saiu.
 - **CNPJ** saiu do rodapé, por decisão do dono. A razão social ficou.
